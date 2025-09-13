@@ -12,7 +12,7 @@
                 <p class="lead mb-4">Streamline your business operations with our comprehensive billing management solution. Track customers, manage inventory, generate bills, and analyze reports all in one place.</p>
                 <div class="d-flex gap-3">
                     <a href="{{ route('bill.create') }}" class="btn btn-light btn-lg px-4">
-                        <i class="fas fa-plus-circle me-2"></i>Create New Bill
+                        <i class="fas fa-plus-circle me-2"></i>Create New Bill 
                     </a>
                     <a href="{{ route('reports.customer') }}" class="btn btn-outline-light btn-lg px-4">
                         <i class="fas fa-chart-line me-2"></i>View Reports
